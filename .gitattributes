@@ -1,0 +1,21 @@
+# Default
+* text=auto
+
+# Java
+*.java text eol=lf
+
+# Gradle
+*.gradle text eol=lf
+/gradlew text eol=lf
+*.bat text eol=crlf
+
+# Configuration
+*.properties text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Documentation
+*.md text eol=lf
+
+# Binary
+*.jar binary
