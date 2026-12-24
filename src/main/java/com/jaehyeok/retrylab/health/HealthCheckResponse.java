@@ -1,7 +1,4 @@
-package com.jaehyeok.retrylab.dto;
-
-import lombok.AllArgsConstructor;
-import lombok.Getter;
+package com.jaehyeok.retrylab.health;
 
 import java.time.LocalDateTime;
 

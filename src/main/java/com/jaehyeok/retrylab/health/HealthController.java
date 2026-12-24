@@ -1,6 +1,5 @@
-package com.jaehyeok.retrylab.controller;
+package com.jaehyeok.retrylab.health;
 
-import com.jaehyeok.retrylab.dto.HealthCheckResponse;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
